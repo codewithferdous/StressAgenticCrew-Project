@@ -1,0 +1,13 @@
+{
+  "verification": {
+    "original_accuracy": 0.9919982218270726,
+    "same_test_rows": true,
+    "identical_predictions": true
+  },
+  "python": "3.12.3",
+  "sklearn": "1.6.1",
+  "pandas": "2.2.3",
+  "numpy": "2.2.3",
+  "seed": 42,
+  "run_at": "2026-11-22 21:58:52"
+}

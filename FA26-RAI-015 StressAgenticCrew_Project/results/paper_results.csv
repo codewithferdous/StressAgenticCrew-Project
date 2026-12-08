@@ -1,0 +1,17 @@
+model,metric,value,source,note
+RandomForest,train_accuracy,0.99,Table 2 (Training score),metric not named; assumed accuracy
+RandomForest,test_accuracy,0.97,Table 2 (Testing score); Abstract,"Abstract: ""Random Forest averaged 97% accuracy"""
+RandomForest,precision,0.97,Sect. 5.1,"""average score of 97% across all the performance metrics (accuracy, precision, recall, F1)"" - not given individually"
+RandomForest,recall,0.97,Sect. 5.1,same statement as above
+RandomForest,f1,0.97,Sect. 5.1,same statement as above
+RandomForest,n_abnormal,18,Table 2,"Abnormal: 3, 4, 5, 7, 9, 10, 11, 12, 14, 15, 18, 20, 21, 24, 25, 26, 33, 34"
+RandomForest,n_normal,16,Table 2,"Normal: 2, 6, 8, 13, 16, 17, 19, 22, 23, 27, 28, 29, 30, 31, 32, 35"
+RandomForest,abnormal_share,0.529,derived from Table 2 (18/34),Abstract says 61% of participants (classifier unspecified)
+AdaBoost,train_accuracy,0.90,Table 2 (Training score),metric not named; assumed accuracy
+AdaBoost,test_accuracy,0.82,Table 2 (Testing score); Abstract,
+AdaBoost,precision,,not reported,
+AdaBoost,recall,,not reported,
+AdaBoost,f1,,not reported,
+AdaBoost,n_abnormal,8,Table 2,"Abnormal: 5, 6, 7, 8, 10, 11, 15, 33"
+AdaBoost,n_normal,26,Table 2,"Normal: 2, 3, 4, 9, 12, 13, 14, 16-32, 34, 35"
+AdaBoost,abnormal_share,0.235,derived from Table 2 (8/34),

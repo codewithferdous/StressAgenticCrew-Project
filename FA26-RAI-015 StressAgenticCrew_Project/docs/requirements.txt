@@ -1,0 +1,15 @@
+# ---- Original StressAgenticCrew dependencies (from the repo README; versions pinned
+# ---- to releases available when the code was written, Feb-Mar 2025) ----
+dash==2.18.2            # Dash 2.x: original code uses app.run_server(), removed in Dash 3.0
+pandas==2.2.3
+numpy==2.2.3
+scikit-learn==1.6.1     # RandomForestClassifier, AdaBoostClassifier, train_test_split, metrics
+matplotlib==3.10.0
+seaborn==0.13.2
+reportlab==4.3.1
+ollama==0.4.7           # code uses response.response -> needs ollama-python >= 0.4
+joblib==1.4.2           # imported by original code (unused)
+
+# ---- Added for this project (reproduction, CV extension, enhanced dashboard) ----
+plotly==5.24.1
+dash-bootstrap-components==1.7.1

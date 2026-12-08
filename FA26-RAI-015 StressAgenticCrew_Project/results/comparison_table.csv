@@ -1,0 +1,22 @@
+model,metric,metric_name,paper,reproduced,difference,difference_pp,paper_source,reproduced_source
+RandomForest,train_accuracy,Training accuracy,0.99,0.9999666581459706,0.009966658145970642,0.9966658145970642,Table 2 (Training score),original code
+RandomForest,test_accuracy,Test accuracy,0.97,0.9919982218270726,0.021998221827072673,2.1998221827072673,Table 2 (Testing score); Abstract,original code
+RandomForest,precision,Precision,0.97,0.988687474444596,0.018687474444596064,1.8687474444596064,Sect. 5.1,original code
+RandomForest,recall,Recall,0.97,0.9868045163923276,0.016804516392327606,1.6804516392327606,Sect. 5.1,original code
+RandomForest,f1,F1-score,0.97,0.9877450980392156,0.017745098039215645,1.7745098039215645,Sect. 5.1,original code
+RandomForest,n_abnormal,# abnormal participants,18.0,18.0,0.0,,Table 2,original code
+RandomForest,abnormal_share,Share abnormal,0.529,0.5294117647058824,0.0004117647058823337,0.04117647058823337,derived from Table 2 (18/34),original code
+AdaBoost,train_accuracy,Training accuracy,0.9,0.8063505117974593,-0.09364948820254071,-9.364948820254071,Table 2 (Training score),added from paper description (Sect. 4.2)
+AdaBoost,test_accuracy,Test accuracy,0.82,0.8051567014892198,-0.014843298510780145,-1.4843298510780145,Table 2 (Testing score); Abstract,added from paper description (Sect. 4.2)
+AdaBoost,precision,Precision,,0.7960893854748603,,,not reported,added from paper description (Sect. 4.2)
+AdaBoost,recall,Recall,,0.5427832947898246,,,not reported,added from paper description (Sect. 4.2)
+AdaBoost,f1,F1-score,,0.6454743994176171,,,not reported,added from paper description (Sect. 4.2)
+AdaBoost,n_abnormal,# abnormal participants,8.0,14.0,6.0,,Table 2,added from paper description (Sect. 4.2)
+AdaBoost,abnormal_share,Share abnormal,0.235,0.4117647058823529,0.17676470588235293,17.676470588235293,derived from Table 2 (8/34),added from paper description (Sect. 4.2)
+AdaBoost_sklearn1.5.2_SAMME.R,train_accuracy,Training accuracy,0.9,0.9012192004623404,0.001219200462340364,0.1219200462340364,Table 2 (Training score),"investigation: same pipeline, scikit-learn 1.5.2 (default algorithm SAMME.R)"
+AdaBoost_sklearn1.5.2_SAMME.R,test_accuracy,Test accuracy,0.82,0.8964214269837741,0.07642142698377419,7.642142698377419,Table 2 (Testing score); Abstract,"investigation: same pipeline, scikit-learn 1.5.2 (default algorithm SAMME.R)"
+AdaBoost_sklearn1.5.2_SAMME.R,precision,Precision,,0.8600315502653091,,,not reported,"investigation: same pipeline, scikit-learn 1.5.2 (default algorithm SAMME.R)"
+AdaBoost_sklearn1.5.2_SAMME.R,recall,Recall,,0.8158073731465106,,,not reported,"investigation: same pipeline, scikit-learn 1.5.2 (default algorithm SAMME.R)"
+AdaBoost_sklearn1.5.2_SAMME.R,f1,F1-score,,0.8373359396816532,,,not reported,"investigation: same pipeline, scikit-learn 1.5.2 (default algorithm SAMME.R)"
+AdaBoost_sklearn1.5.2_SAMME.R,n_abnormal,# abnormal participants,8.0,8.0,0.0,,Table 2,"investigation: same pipeline, scikit-learn 1.5.2 (default algorithm SAMME.R)"
+AdaBoost_sklearn1.5.2_SAMME.R,abnormal_share,Share abnormal,0.235,0.23529411764705882,0.0002941176470588336,0.02941176470588336,derived from Table 2 (8/34),"investigation: same pipeline, scikit-learn 1.5.2 (default algorithm SAMME.R)"
